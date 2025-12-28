@@ -1,0 +1,113 @@
+2025-12-21 20:44:48,957 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-21 20:45:55,917 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-21 20:45:55,939 - Frontend - INFO - User Query: hi
+2025-12-21 20:45:55,946 - Frontend - ERROR - ❌ AI Generation Error: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.
+2025-12-21 21:33:46,253 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-21 21:33:51,449 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-21 21:33:51,462 - Frontend - INFO - User Query: hi
+2025-12-21 21:34:27,752 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-21 21:34:32,642 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-21 21:34:32,652 - Frontend - INFO - Starting extraction for: artificial-intelligence-home-assistant-project-sample-proposal.pdf
+2025-12-21 21:34:35,020 - Frontend - INFO - ✅ RFP Extraction completed successfully.
+2025-12-21 21:34:51,440 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-21 21:34:51,457 - Frontend - INFO - User Query: explain me
+2025-12-21 21:35:29,141 - Frontend - ERROR - ❌ AI Generation Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-12-22 19:14:58,936 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:16:16,250 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:16:17,516 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:16:17,529 - Frontend - INFO - Starting extraction for: artificial-intelligence-home-assistant-project-sample-proposal copy.pdf
+2025-12-22 19:16:20,021 - Frontend - INFO - ✅ RFP Extraction completed successfully.
+2025-12-22 19:16:31,841 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:16:31,861 - Frontend - INFO - User Query: explain. me all this
+2025-12-22 19:16:36,353 - Frontend - ERROR - ❌ AI Generation Error: Error while deserializing header: invalid JSON in header: EOF while parsing a value at line 1 column 0
+2025-12-23 00:27:14,575 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-23 00:27:40,169 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-23 00:27:42,778 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-23 00:27:42,783 - Frontend - INFO - Starting extraction for: artificial-intelligence-home-assistant-project-sample-proposal copy.pdf
+2025-12-23 00:27:44,848 - Frontend - INFO - ✅ RFP Extraction completed successfully.
+2025-12-23 00:28:02,291 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-23 00:28:02,300 - Frontend - INFO - User Query: explain me all this
+2025-12-23 00:28:16,971 - Frontend - INFO - ✅ AI Response generated successfully.
+2025-12-23 00:28:31,518 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-23 00:28:31,546 - Frontend - INFO - PDF Generated: DocuMind_Draft.pdf
+2025-12-23 00:28:32,917 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-23 00:28:53,651 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-23 00:28:54,696 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-23 00:28:54,707 - Frontend - INFO - Attempting to ingest: 9781040128510.pdf
+2025-12-23 00:30:22,682 - Frontend - INFO - ✅ Successfully ingested: 9781040128510.pdf
+2025-12-22 19:41:41,634 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:41:53,174 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:41:54,284 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:41:54,314 - Frontend - INFO - Starting extraction for: artificial-intelligence-home-assistant-project-sample-proposal.pdf
+2025-12-22 19:41:56,503 - Frontend - INFO - ✅ RFP Extraction completed successfully.
+2025-12-22 19:42:03,653 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:42:03,674 - Frontend - INFO - User Query: explain me all this
+2025-12-22 19:43:28,676 - Frontend - INFO - ✅ AI Response generated successfully.
+2025-12-22 19:43:37,983 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:43:38,046 - Frontend - INFO - PDF Generated: DocuMind_Draft.pdf
+2025-12-22 19:43:39,401 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:44:32,526 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:44:32,551 - Frontend - INFO - PDF Generated: DocuMind_Draft.pdf
+2025-12-22 19:44:34,718 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:45:02,096 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:45:04,244 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:45:04,257 - Frontend - INFO - Attempting to ingest: artificial-intelligence-home-assistant-project-sample-proposal copy.pdf
+2025-12-22 19:45:11,485 - Frontend - INFO - ✅ Successfully ingested: artificial-intelligence-home-assistant-project-sample-proposal copy.pdf
+2025-12-22 19:45:23,207 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:45:23,434 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:45:24,428 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 19:45:24,437 - Frontend - INFO - Attempting to ingest: NeedipeDIA CSO HHM402-23-SC-0002 CALL - TFS.pdf
+2025-12-22 19:45:31,780 - Frontend - INFO - ✅ Successfully ingested: NeedipeDIA CSO HHM402-23-SC-0002 CALL - TFS.pdf
+2025-12-22 20:04:08,102 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:04:18,924 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:04:20,069 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:04:20,079 - Frontend - INFO - Attempting to ingest: Website-RFP.pdf
+2025-12-22 20:07:03,319 - Frontend - INFO - Successfully ingested: Website-RFP.pdf
+2025-12-22 20:08:01,935 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:08:01,950 - Frontend - INFO - User Query: tell me what you learned from the ingested pdf
+2025-12-22 20:08:22,935 - Frontend - INFO -  AI Response generated successfully.
+2025-12-22 20:11:48,406 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:11:50,976 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:11:50,987 - Frontend - INFO - Starting extraction for: Website-RFP.pdf
+2025-12-22 20:11:52,559 - Frontend - INFO -  RFP Extraction completed successfully.
+2025-12-22 20:14:32,573 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:14:39,324 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:14:39,337 - Frontend - INFO - User Query: hi
+2025-12-22 20:14:49,498 - Frontend - INFO -  AI Response generated successfully.
+2025-12-22 20:15:54,995 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:15:56,445 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-22 20:15:56,474 - Frontend - INFO - Starting extraction for: 14-Crowe-LLP-Combined-Files.pdf
+2025-12-22 20:16:01,399 - Frontend - INFO -  RFP Extraction completed successfully.
+2025-12-25 20:20:22,207 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:20:43,239 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:20:46,135 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:20:46,144 - Frontend - INFO - Attempting to ingest: artificial-intelligence-home-assistant-project-sample-proposal copy.pdf
+2025-12-25 20:20:55,609 - Frontend - INFO - Successfully ingested: artificial-intelligence-home-assistant-project-sample-proposal copy.pdf
+2025-12-25 20:21:06,793 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:21:08,587 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:21:08,670 - Frontend - INFO - Starting extraction for: RFP-Equalis-and-Insight-EQ-013120-01-RFP-Response-1.pdf
+2025-12-25 20:21:14,294 - Frontend - INFO -  RFP Extraction completed successfully.
+2025-12-25 20:21:53,692 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:21:53,712 - Frontend - INFO - User Query: ok explain me all the knowledge you have about raps and which are save in your knowledge base all thigs
+2025-12-25 20:22:02,142 - Frontend - INFO -  AI Response generated successfully.
+2025-12-25 20:25:07,296 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:25:07,333 - Frontend - INFO - PDF Generated: DocuMind_Draft.pdf
+2025-12-25 20:25:09,073 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:25:26,896 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:25:27,972 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:51:51,068 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:52:03,094 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:52:04,551 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:52:04,568 - Frontend - INFO - Attempting to ingest: google_secure_ai_framework_approach.pdf
+2025-12-25 20:52:19,098 - Frontend - INFO - Successfully ingested: google_secure_ai_framework_approach.pdf
+2025-12-25 20:52:26,194 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:52:28,292 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:52:28,321 - Frontend - INFO - Starting extraction for: google_secure_ai_framework_approach.pdf
+2025-12-25 20:52:36,540 - Frontend - INFO -  RFP Extraction completed successfully.
+2025-12-25 20:53:02,941 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:53:02,961 - Frontend - INFO - User Query: write a proposal for me one these details
+2025-12-25 20:53:16,584 - Frontend - INFO -  AI Response generated successfully.
+2025-12-25 20:53:26,245 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-25 20:53:26,324 - Frontend - INFO - PDF Generated: DocuMind_Draft.pdf
+2025-12-25 20:53:28,127 - Frontend - INFO - DocuMind Interface initialized.
+2025-12-28 14:29:44,382 - Frontend - INFO - DocuMind Interface initialized.

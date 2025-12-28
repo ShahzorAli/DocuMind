@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  documind-app:
+    build: .
+    container_name: documind_container
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    command: python -m streamlit run app/frontend.py
+    restart: unless-stopped

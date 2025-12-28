@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-chroma
+langchain-huggingface
+chromadb
+pypdf
+python-dotenv
+reportlab
+watchdog
+huggingface_hub
+sentence-transformers
